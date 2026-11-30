@@ -577,8 +577,7 @@ For general discussion or suggestions, you can also [open an issue in this repos
 
 **The Last Mile of Retrieval: A Survey of Evolving Retrieval Roles in the LLM Era**
 
-- **arXiv** · `<ARXIV_URL>`
-- **Hugging Face Papers** · `<HUGGING_FACE_PAPERS_URL>`
+- **alphaarXiv** · [`https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era`](https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era)
 
 This comprehensive survey provides a four-role framework for understanding how LLMs are reshaping the work between retrieval and task completion, reviews representative methods and benchmarks, and compares emerging approaches in which models compute over corpus material at test time.
 
@@ -591,13 +590,11 @@ This comprehensive survey provides a four-role framework for understanding how L
 If you find this survey helpful in your research, please consider citing:
 
 ```bibtex
-@misc{<CITATION_KEY>,
-  title         = {{The Last Mile of Retrieval: A Survey of Evolving Retrieval Roles in the LLM Era}},
-  author        = {<AUTHORS>},
-  year          = {<YEAR>},
-  eprint        = {<ARXIV_ID>},
-  archivePrefix = {arXiv},
-  primaryClass  = {<ARXIV_PRIMARY_CLASS>},
-  url           = {<ARXIV_URL>}
+@misc{2611.retrieval-roles-llm-era,
+      title={The Last Mile of Retrieval: A Survey of Evolving Retrieval Roles in the LLM Era},
+      author={Xinping Zhao and Jiaxin Xu and Xin Zhang and Xianhao Xiong and Mengjia Zhou and Jiachen Wang and Huiyao Chen and Zhipeng Yin and Guohong Fu and Meishan Zhang and Baotian Hu},
+      year={2026},
+      publisher={alphaXiv},
+      url={https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era},
 }
 ```
