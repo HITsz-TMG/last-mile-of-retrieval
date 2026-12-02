@@ -578,6 +578,7 @@ For general discussion or suggestions, you can also [open an issue in this repos
 **The Last Mile of Retrieval: A Survey of Evolving Retrieval Roles in the LLM Era**
 
 - **alphaarXiv** · [`https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era`](https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era)
+- **Preprints.org** · [`https://www.preprints.org/manuscript/202612.0134`](https://www.preprints.org/manuscript/202612.0134)
 
 This comprehensive survey provides a four-role framework for understanding how LLMs are reshaping the work between retrieval and task completion, reviews representative methods and benchmarks, and compares emerging approaches in which models compute over corpus material at test time.
 
