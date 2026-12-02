@@ -2,6 +2,8 @@
 
 Who does the work between finding relevant information and completing a task? As large language models (LLMs) take on more of this last mile, the responsibilities of users, retrieval systems, and models shift. This survey organizes representative methods and benchmarks around four retrieval roles and compares emerging approaches to computing over corpus material at test time.
 
+**Paper** · [alphaXiv](https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era) · [Preprints.org](https://www.preprints.org/manuscript/202612.0134)
+
 <a name="start-here"></a>**Contents** · [Evolving Roles](#four-evolving-retrieval-roles) · [Retrieval Systems](#retrieval-systems-under-growing-llm-agency) · [Reading List](#reading-list) · [TTC Methods](#ttc-methods) · [Benchmark Index](#benchmark-index) · [Trends](#retrieval-trends) · [Contributing](#contributing) · [Contact](#contact) · [Our Paper](#our-paper) · [Citation](#citation)
 
 <a href="assets/four-retrieval-roles.png"><img src="assets/four-retrieval-roles.png" width="800" alt="Four retrieval roles illustrating who directs search and who works with corpus material"></a>
@@ -567,7 +569,7 @@ We welcome questions about the survey, suggestions, and collaboration inquiries.
 **Xinping Zhao**<br>
 📧 **Email** · [zhaoxinping.cn@gmail.com](mailto:zhaoxinping.cn@gmail.com)
 
-For general discussion or suggestions, you can also [open an issue in this repository](https://github.com/ItsukiFujii/last-mile-of-retrieval/issues).
+For general discussion or suggestions, you can also [open an issue in this repository](https://github.com/HITsz-TMG/last-mile-of-retrieval/issues).
 
 ---
 
