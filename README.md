@@ -4,6 +4,8 @@ Who does the work between finding relevant information and completing a task? As
 
 **Paper** · [alphaXiv](https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era) · [Preprints.org](https://www.preprints.org/manuscript/202612.0134)
 
+**🤗 Hugging Face Collection** · [Models for Retrieval as TTC](https://huggingface.co/collections/Yuki131/retrieval-as-test-time-compute)
+
 <a name="start-here"></a>**Contents** · [Evolving Roles](#four-evolving-retrieval-roles) · [Retrieval Systems](#retrieval-systems-under-growing-llm-agency) · [Reading List](#reading-list) · [TTC Methods](#ttc-methods) · [Benchmark Index](#benchmark-index) · [Trends](#retrieval-trends) · [Contributing](#contributing) · [Contact](#contact) · [Our Paper](#our-paper) · [Citation](#citation)
 
 <a href="assets/four-retrieval-roles.png"><img src="assets/four-retrieval-roles.png" width="800" alt="Four retrieval roles illustrating who directs search and who works with corpus material"></a>
