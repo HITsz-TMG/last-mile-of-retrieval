@@ -1,12 +1,12 @@
 # The Last Mile of Retrieval: A Survey of Evolving Retrieval Roles in the LLM Era
 
-**Is Retrieval Dead? What’s Next for IR Research in the Post-RAG Era?**
+**Is Retrieval Dead? 🤨 What’s Next for IR Research in the Post-RAG Era? 🤔**
 
 In traditional search, retrieval serves as **Output**: the system returns a ranked list, and the user takes it from there. We call the work between finding relevant material and using it to complete a task **the last mile of retrieval**.
 
 LLMs take on more of that work across three roles. In **Context**, the model answers using passages selected by a retriever. In **Tool**, the model decides when and what to search for, while the retriever selects the results. In **Test-Time Compute (TTC)**, the model exercises greater agency by computing over corpus material at test time and using intermediate results to decide what to do next.
 
-Our survey reviews representative methods and benchmarks across all four retrieval roles and outlines what IR research should focus on in the post-RAG era.
+Our survey reviews representative methods and benchmarks across all four retrieval roles and outlines what IR research should focus on in the post-RAG era. 🥰
 
 **Paper** · [alphaXiv](https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era) · [Preprints.org](https://www.preprints.org/manuscript/202612.0134)
 
