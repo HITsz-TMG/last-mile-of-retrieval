@@ -87,24 +87,13 @@ The Output example evaluates a ranked list. In the other three examples, the mod
 <a name="tool-vs-ttc"></a>
 <a name="one-benchmark-two-retrieval-protocols"></a>
 
-### Tool and TTC on BrowseComp-Plus
+### Tool vs. TTC
 
-BrowseComp-Plus pairs hard-to-find factual questions with a fixed document collection. The original benchmark and the Direct Corpus Interaction (DCI) study illustrate two ways a model can find evidence for an answer.
+BrowseComp-Plus pairs challenging factual questions with a fixed document corpus. The original search-agent experiments and the Direct Corpus Interaction (DCI) study illustrate two ways an agent can access that corpus.
 
-- **Tool.** In the original search-agent experiments, the model sends a query to a retriever. The retriever ranks documents and returns the top matches. The model can use a clue in those results to choose its next query.
-- **Test-time compute (TTC).** In the DCI study, the model works directly with corpus files through a terminal. It can combine commands to find a name, read the lines around each match, and compare dates from two documents.
+- **Tool.** The agent submits a query to a retriever. In the default search-only setup, the retriever returns the top five results, each containing up to 512 tokens from the beginning of its document. The agent can use these previews to formulate a new query, which the retriever runs against the same corpus to return the top five results for that query. [BrowseComp-Plus](https://aclanthology.org/2026.acl-long.1023/)
+- **Test-Time Compute (TTC).** In the DCI study, the agent searches the corpus files directly through a terminal. It can search for a name, inspect the lines around a match, and use what it finds to decide which file or passage to read next. [Direct Corpus Interaction](https://arxiv.org/abs/2605.05242)
 
-Both BrowseComp-Plus settings score the final answer. When comparing accuracy, check each study’s question set, search or turn budget, and grading criteria.
-
-#### Further reading
-
-- [BrowseComp](https://arxiv.org/abs/2504.12516v1)
-- [BrowseComp-Plus](https://aclanthology.org/2026.acl-long.1023/)
-- [Search-R1](https://arxiv.org/abs/2503.09516)
-- [Direct Corpus Interaction (DCI)](https://arxiv.org/abs/2605.05242)
-- [GrepSeek](https://arxiv.org/abs/2605.29307)
-- [DR-DCI](https://arxiv.org/abs/2606.14885)
-- [Programmatic Search Agents (PSA)](https://arxiv.org/abs/2610.06689v1)
 
 <a name="retrieval-systems-under-growing-llm-agency"></a>
 
