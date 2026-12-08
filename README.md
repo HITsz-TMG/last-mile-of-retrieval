@@ -259,6 +259,7 @@ _The left panel shows a retrieval pipeline selecting evidence for the model. The
 - **Recursive Language Models** [![arXiv 2025.12](https://img.shields.io/badge/arXiv-2025.12-red)](https://arxiv.org/abs/2512.24601v3) [![GitHub repository](https://img.shields.io/github/stars/alexzhang13/rlm.svg?style=social)](https://github.com/alexzhang13/rlm)
 - **Coding Agents are Effective Long-Context Processors** [![arXiv 2026.03](https://img.shields.io/badge/arXiv-2026.03-red)](https://arxiv.org/abs/2603.20432v1) [![GitHub repository](https://img.shields.io/github/stars/weilicao/Coding_Agents_are_Effective_Long_Context_Processors.svg?style=social)](https://github.com/weilicao/Coding_Agents_are_Effective_Long_Context_Processors)
 - **Programmatic Search Agents: Extending Agentic Search Beyond Query Reformulation** [![arXiv 2026.10](https://img.shields.io/badge/arXiv-2026.10-red)](https://arxiv.org/abs/2610.06689v1)
+- **Freehand: The Bitter Lesson Comes to Agent Harnesses** [![arXiv 2026.12](https://img.shields.io/badge/arXiv-2026.12-red)](https://arxiv.org/abs/2612.02442) [![GitHub repository](https://img.shields.io/github/stars/microsoft/FreeHand.svg?style=social)](https://github.com/microsoft/FreeHand)
 
 **Retrieval-guided interaction**
 
