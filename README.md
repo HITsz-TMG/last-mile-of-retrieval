@@ -266,6 +266,8 @@ _The left panel shows a retrieval pipeline selecting evidence for the model. The
 - **Dr-DCI: Scaling Direct Corpus Interaction via Dynamic Workspace Expansion** [![arXiv 2026.06](https://img.shields.io/badge/arXiv-2026.06-red)](https://arxiv.org/abs/2606.14885) [![GitHub repository](https://img.shields.io/github/stars/EigenTom/DR-DCI.svg?style=social)](https://github.com/EigenTom/DR-DCI)
 - **Towards Retrieving Interaction Spaces for Agentic Search** [![arXiv 2026.06](https://img.shields.io/badge/arXiv-2026.06-red)](https://arxiv.org/abs/2606.06880) [![GitHub repository](https://img.shields.io/github/stars/texttron/RISE.svg?style=social)](https://github.com/texttron/RISE)
 - **A New Role for Relevance: Guiding Corpus Interaction in Agentic Search** [![arXiv 2026.07](https://img.shields.io/badge/arXiv-2026.07-red)](https://arxiv.org/abs/2607.24223) [![GitHub repository](https://img.shields.io/github/stars/LeqsNaN/RARG.svg?style=social)](https://github.com/LeqsNaN/RARG)
+- **DR Tulu 2: Scaling Simulated Environments for Deep Research Agents** [![arXiv 2026.12](https://img.shields.io/badge/arXiv-2026.12-red)](https://arxiv.org/abs/2612.02821) [![GitHub repository](https://img.shields.io/github/stars/allenai/dr-tulu2.svg?style=social)](https://github.com/allenai/dr-tulu2)
+
 
 **Structured corpus navigation**
 
@@ -340,6 +342,7 @@ A retriever helps identify material that the model can then explore or process i
 | **DR-DCI**<br>[Paper](https://arxiv.org/abs/2606.14885) · [Code](https://github.com/EigenTom/DR-DCI) | Search index                  | Pull, shell, file reads                   | Retrieved documents persist in an expandable local workspace | Prompting    | The reported ablations cap each run at 300 turns. The Dynamic Pull experiments on BrowseComp-Plus and Wiki-18 use a budget of 300–600 documents per pull. |
 | **RISE**<br>[Paper](https://arxiv.org/abs/2606.06880) · [Code](https://github.com/texttron/RISE) | Search and navigation indexes | Shell, file reads, search API, navigation | Each subquery adds retrieved documents to the same workspace for the current question | Prompting    | The BrowseComp-Plus experiments cap each query at 100 model calls and 1 hour. The retrieval default is top-k of 1,000 per subquery. |
 | **RARG / RARG+ / RARG++**<br>[Paper](https://arxiv.org/abs/2607.24223) · [Code](https://github.com/LeqsNaN/RARG) | Search index                  | Shell, file reads, search API             | Relevance signals steer exploration within a document scope  | Prompting    | The survey reports ≤100 turns per task and up to 10,000 document paths per scope. The reported experiments cap returned `rg` matches per search at 30 on BrowseComp-Plus and 60 on BRIGHT. |
+| **DR Tulu 2**<br>[Paper](https://arxiv.org/abs/2612.02821) · [Code](https://github.com/allenai/dr-tulu2) | Search index | Top-10 search snippets and terminal commands over document text | Iterative search and terminal loop | RL | Up to 150 tool calls per question on BrowseComp-Plus. |
 
 #### Structured corpus navigation
 
