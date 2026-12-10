@@ -1,17 +1,23 @@
 # The Last Mile of Retrieval: A Survey of Evolving Retrieval Roles in the LLM Era
 
+[![Paper: alphaXiv](https://img.shields.io/badge/Paper-alphaXiv-B31B1B?style=flat)](https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era)
+[![Hugging Face Collection: TTC Models](https://img.shields.io/badge/%F0%9F%A4%97%20Collection-TTC%20Models-FFBF47?style=flat)](https://huggingface.co/collections/Yuki131/retrieval-as-test-time-compute)
+[![Index: TTC Methods](https://img.shields.io/badge/Index-TTC%20Methods-007EC6?style=flat)](#ttc-methods)
+[![Benchmarks: Browse](https://img.shields.io/badge/Benchmarks-Browse-4C8C4A?style=flat)](#benchmark-index)
+[![Contribute: Guidelines](https://img.shields.io/badge/Contribute-Guidelines-7957B8?style=flat)](#contributing)
+
 **Is Retrieval Dead? 🤨 What’s Next for IR Research in the Post-RAG Era? 🤔**
 
 In traditional search, retrieval serves as **Output**: the system returns a ranked list, and the user takes it from there. We call the work between finding relevant material and using it to complete a task **the last mile of retrieval**.
 
 LLMs take on more of that work across three roles. In **Context**, the model answers using passages selected by a retriever. In **Tool**, the model decides when and what to search for, while the retriever selects the results. In **Test-Time Compute (TTC)**, the model exercises greater agency by computing over corpus material at test time and using intermediate results to decide what to do next.
 
-Our survey reviews representative methods and benchmarks across all four retrieval roles and outlines what IR research should focus on in the post-RAG era. 🥰
+Our survey reviews representative methods and benchmarks across all four retrieval roles and outlines what IR research should focus on in the post-RAG era.
 
 **Paper** · [alphaXiv](https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era) · [Preprints.org](https://www.preprints.org/manuscript/202612.0134)
-
+<!--
 **🤗 Hugging Face Collection** · [Models for Retrieval as TTC](https://huggingface.co/collections/Yuki131/retrieval-as-test-time-compute)
-
+-->
 <a name="start-here"></a>**Contents** · [Evolving Roles](#four-evolving-retrieval-roles) · [Retrieval Systems](#retrieval-systems-under-growing-llm-agency) · [Reading List](#reading-list) · [TTC Methods](#ttc-methods) · [Benchmark Index](#benchmark-index) · [Trends](#retrieval-trends) · [Contributing](#contributing) · [Contact](#contact) · [Our Paper](#our-paper) · [Citation](#citation)
 
 <a href="assets/four-retrieval-roles.png"><img src="assets/four-retrieval-roles.png" width="800" alt="Four retrieval roles illustrating who directs search and who works with corpus material"></a>
