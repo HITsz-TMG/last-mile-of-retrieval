@@ -290,6 +290,7 @@ _The left panel shows a retrieval pipeline selecting evidence for the model. The
 - **DeepRepoQA: Code Repository Question Answering with Deep Agent Exploration** [![arXiv 2026.08](https://img.shields.io/badge/arXiv-2026.08-red)](https://arxiv.org/abs/2608.24221v1) [![GitHub repository](https://img.shields.io/github/stars/peng-weihan/DeepRepoQA.svg?style=social)](https://github.com/peng-weihan/DeepRepoQA)
 - **Deep Agentic Search for Repository-Level Code Question Answering: An Empirical Study** [![arXiv 2026.08](https://img.shields.io/badge/arXiv-2026.08-red)](https://arxiv.org/abs/2608.01507v1) [![GitHub repository](https://img.shields.io/github/stars/borailci/deep-agent-backend.svg?style=social)](https://github.com/borailci/deep-agent-backend)
 - **LocAgent: Graph-Guided LLM Agents for Code Localization** [![ACL 2025.07](https://img.shields.io/badge/ACL-2025.07-blue)](https://aclanthology.org/2025.acl-long.426/) [![GitHub repository](https://img.shields.io/github/stars/gersteinlab/LocAgent.svg?style=social)](https://github.com/gersteinlab/LocAgent)
+- **Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization** [![arXiv 2026.12](https://img.shields.io/badge/arXiv-2026.12-red)](https://arxiv.org/abs/2612.13150)
 
 <a name="ttc-methods"></a>
 
