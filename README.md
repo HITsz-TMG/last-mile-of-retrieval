@@ -10,7 +10,7 @@
 
 In traditional search, retrieval serves as **Output**: the system returns a ranked list, and the user takes it from there. We call the work between finding relevant material and using it to complete a task **the last mile of retrieval**.
 
-LLMs take on more of that work across three roles. In **Context**, the model answers using passages selected by a retriever. In **Tool**, the model decides when and what to search for, while the retriever selects the results. In **Test-Time Compute (TTC)**, the model exercises greater agency by computing over corpus material at test time and using intermediate results to decide what to do next.
+LLMs take on more of that work across three roles. In **Context**, the model answers using passages selected by a retriever. In **Tool**, the model decides when and what to search for, while the retriever selects the results. In **Test-Time Compute (TTC)**, the model exercises greater agency by computing over corpus material at test time and using intermediate results to guide further exploration. This extends the last mile to include work traditionally handled by specialized retrieval systems.
 
 Our survey reviews representative methods and benchmarks across all four retrieval roles and outlines what IR research should focus on in the post-RAG era.
 
