@@ -529,9 +529,9 @@ _Papers are grouped by first submission. The analysis uses the titles and abstra
 
 ### Current Limitations
 
-- **Scope.** This survey examines how the role of retrieval evolves as LLMs assume greater responsibility for information retrieval. It covers individual research areas and techniques selectively.
-- **Coverage.** Rapid growth in the TTC literature makes a complete inventory of relevant studies difficult.
-- **Depth across roles.** TTC receives the most detailed method comparison. Output, Context, and Tool receive shorter treatments.
+- **Coverage.** The rapid emergence of new work, particularly on retrieval as TTC, makes it difficult to provide exhaustive coverage.
+- **Depth across roles.** We focus mainly on retrieval as TTC. Our discussion of retrieval as output, context, and tool is relatively concise, as these areas have been extensively reviewed in prior surveys.
+- **Empirical findings.** Our empirical synthesis draws on experiments reported in prior studies. The effects of workspace design, information organization, and computational budgets may vary across models, tasks, and corpora.
 
 ### Future Research Directions
 
