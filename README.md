@@ -55,11 +55,11 @@ Consider a user looking for an answer in a document collection. In the **Output*
 
 In the **Tool** setting, the model decides when to search and what to request. The underlying retriever matches each request against the corpus and selects candidates. With **test-time compute (TTC)**, the model decides which operations to run on accessible corpus material and how to combine the results. These roles can coexist. A model can use an index to find documents and then use code to filter, read, and compare their contents.
 
-### Defining Capabilities and Relative Reliance
+### Shifting Responsibilities in the Last Mile of Retrieval
 
 <!-- Match both comparisons to the survey table titled "Defining capabilities and relative reliance across the four retrieval roles". -->
 
-**Defining capabilities.** A check mark (✓) indicates a defining model capability. A cross (×) means the role does not require that capability.
+**Defining capabilities.** A check mark (✓) indicates a capability typically associated with the role. A cross (×) means the role does not require that capability.
 
 | Retrieval role | Answer generation | Retrieval agency | Corpus interaction |
 | -------------- | :---------------: | :--------------: | :----------------: |
@@ -76,6 +76,15 @@ In the **Tool** setting, the model decides when to search and what to request. T
 | **Context**    |     Low     |       High        |     Medium      |
 | **Tool**       |     Low     |      Medium       |      High       |
 | **TTC**        |     Low     |        Low        |      High       |
+
+**Shifts in responsibility.** LLMs increasingly take on work previously left to users. In TTC, the last mile extends to work traditionally handled by specialized retrieval systems.
+
+| Retrieval role | User → LLM | Retrieval system → LLM |
+| --- | --- | --- |
+| **Output** | — | — |
+| **Context** | Answer generation | — |
+| **Tool** | Answer generation + retrieval agency | — |
+| **TTC** | Answer generation + retrieval agency | **Corpus interaction** |
 
 ### Evaluation Protocols by Role
 
